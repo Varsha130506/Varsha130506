@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hey there, I'm Zaira!
+# 👋 Hey there, I'm Saivarsha H!
 
 ### AI Engineer in Progress | Full-Stack Developer | Tech Enthusiast
 
@@ -14,7 +14,7 @@ Building intelligent applications, exploring emerging technologies, and turning 
 
 ## 👩‍💻 About Me
 
-- 🎓 Computer Science Student.
+- 🎓 Computer Science and Business Systems Student.
 - 🤖 Interested in Artificial Intelligence and Machine Learning.
 - 💻 Exploring Full-Stack Development.
 - 🚀 Passionate about building practical, innovative applications.
