@@ -23,6 +23,14 @@ Building intelligent applications, exploring emerging technologies, and turning 
 
 ---
 
+## 🌐 My Portfolio
+
+Check out my projects, technical skills and development journey:
+
+🚀 [Visit My Portfolio](https://saivarsha-portfolio.vercel.app)
+
+---
+
 ## 🛠️ Tech Stack
 
 ### Programming Languages
