@@ -1,16 +1,103 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Varsha130506/Varsha130506** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hey there, I'm Zaira!
 
-Here are some ideas to get you started:
+### AI Engineer in Progress | Full-Stack Developer | Tech Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building intelligent applications, exploring emerging technologies, and turning ideas into real-world solutions.
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=9B7EDE&center=true&vCenter=true&width=600&lines=Exploring+Artificial+Intelligence+%F0%9F%A4%96;Building+Full-Stack+Applications+%F0%9F%92%BB;Learning+Something+New+Every+Day+%F0%9F%9A%80" />
+
+</div>
+
+---
+
+## 👩‍💻 About Me
+
+- 🎓 Computer Science Student.
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 💻 Exploring Full-Stack Development.
+- 🚀 Passionate about building practical, innovative applications.
+- 🌱 Always learning and experimenting with new technologies.
+- 🤝 Open to collaborations, internships and exciting opportunities.
+
+---
+
+## 🛠️ Tech Stack
+
+### Programming Languages
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,js,ts" />
+</p>
+
+### Frontend Development
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,vite" />
+</p>
+
+### Backend & Database
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi,spring,mysql" />
+</p>
+
+### Tools & Platforms
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 📚 StudyPal
+An AI-powered study companion designed to make learning more interactive and productive.
+
+### 💰 MINTFLOW
+A personal finance platform focused on financial tracking and management.
+
+### 🛒 Omni-Cart
+A full-stack e-commerce application exploring modern web development.
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Varsha130506&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Varsha130506&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🌱 Currently Learning
+
+- Artificial Intelligence
+- Machine Learning
+- Generative AI
+- Advanced Backend Development
+- Software Engineering
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/Varsha130506">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### ✨ Building. Learning. Innovating. ✨
+
+*"Great things are built one commit at a time."*
+
+</div>
